@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title desc">
+  <title id="title">МАИнчик</title>
+  <desc id="desc">Telegram-бот для знакомств студентов МАИ. 1 400 пользователей за первую неделю. Открыть канал ↗</desc>
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="113" cy="170" r="217">
+      <stop stop-color="#decaff"/>
+      <stop offset=".39" stop-color="#9061fb"/>
+      <stop offset=".62" stop-color="#472882"/>
+      <stop offset=".85" stop-color="#1b172b"/>
+      <stop offset="1" stop-color="#14151c"/>
+    </radialGradient>
+    <radialGradient id="pearl">
+      <stop stop-color="#fffdfd"/>
+      <stop offset=".32" stop-color="#ffc7eb" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#b66aff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wash">
+      <stop stop-color="#7756fb" stop-opacity=".65"/>
+      <stop offset=".48" stop-color="#613fca" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#361e88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="silk">
+      <stop stop-color="#ffd9f5" stop-opacity=".78"/>
+      <stop offset=".28" stop-color="#c891fc" stop-opacity=".49"/>
+      <stop offset="1" stop-color="#7a43ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="avatar"><circle cx="320" cy="320" r="320"/></clipPath>
+    <clipPath id="card"><rect width="1040" height="300" rx="32"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1040" height="300" fill="url(#glow)"/>
+    <ellipse cx="83" cy="83" rx="119" ry="66" fill="url(#pearl)" transform="rotate(-35 83 83)"/>
+    <ellipse cx="573" cy="350" rx="720" ry="176" fill="url(#wash)" opacity=".68"/>
+    <ellipse cx="935" cy="-37" rx="776" ry="245" fill="url(#wash)" opacity=".64"/>
+    <ellipse cx="1075" cy="130" rx="250" ry="317" fill="url(#wash)"/>
+    <ellipse cx="1052" cy="146" rx="205" ry="91" fill="url(#silk)" transform="rotate(-39 1052 146)"/>
+    <ellipse cx="806" cy="321" rx="458" ry="79" fill="url(#silk)" opacity=".54"/>
+    <g transform="translate(50 58) scale(.2875)" clip-path="url(#avatar)">
+      <rect width="640" height="640" fill="#6554f4"/>
+      <g fill="#b9b3f6">
+        <path id="heart" d="M0-10C-4-25-20-24-15-6Q-12 5 0 17Q13 4 15-7C19-24 4-25 0-10Z"/>
+        <use xlink:href="#heart" transform="translate(334 42) rotate(-17)"/>
+        <use xlink:href="#heart" transform="translate(203 65) rotate(41)"/>
+        <use xlink:href="#heart" transform="translate(124 147) rotate(-31)"/>
+        <use xlink:href="#heart" transform="translate(491 399) rotate(9) scale(.93)"/>
+        <use xlink:href="#heart" transform="translate(208 497) rotate(-20)"/>
+        <use xlink:href="#heart" transform="translate(309 586) rotate(-27)"/>
+      </g>
+      <g fill="#d287c7">
+        <use xlink:href="#heart" transform="translate(504 152) rotate(-24)"/>
+        <use xlink:href="#heart" transform="translate(564 273) rotate(45)"/>
+        <use xlink:href="#heart" transform="translate(197 245) rotate(11)"/>
+        <use xlink:href="#heart" transform="translate(151 349) rotate(28)"/>
+        <use xlink:href="#heart" transform="translate(104 467) rotate(-32)"/>
+        <use xlink:href="#heart" transform="translate(158 554) rotate(24)"/>
+        <use xlink:href="#heart" transform="translate(532 518) rotate(21)"/>
+        <use xlink:href="#heart" transform="translate(599 403) rotate(-9)"/>
+      </g>
+      <g fill="#bb50ab">
+        <use xlink:href="#heart" transform="translate(451 71) rotate(-7)"/>
+        <use xlink:href="#heart" transform="translate(253 135) rotate(-12)"/>
+        <use xlink:href="#heart" transform="translate(379 168) rotate(-19)"/>
+        <use xlink:href="#heart" transform="translate(39 266) rotate(28)"/>
+        <use xlink:href="#heart" transform="translate(40 402) rotate(-8)"/>
+        <use xlink:href="#heart" transform="translate(361 420) rotate(5)"/>
+        <use xlink:href="#heart" transform="translate(420 533) rotate(32)"/>
+      </g>
+      <path fill="#fff" fill-rule="evenodd" d="M107 252C164 237 204 194 207 138.5H406C480 138.5 524 189 524 253C524 374 440 488 311 539C200 490 121 384 107 252Z
+        M130.5 267C146 371 214 469 311 515.5C426 468 502 362 502 253C502 197 464 160.5 406 160.5H226C216 211 181 249 130.5 267Z"/>
+      <path fill="#fff" d="M280.5 265.5C280 236 300 210.5 325.5 210.5C346 210.5 360 224 369 244C385 225 407 220 425 230C458 248 458 296 427 323C407 341 378 354 345 379L330.5 359C351 330 345 280 314 267C303 262 290 262 280.5 265.5Z
+        M260 303C270 269 310 266 324 291C335 310 333 334 321 354L286 407.5C254 389 222 380 207 357C190 331 197 302 217 293C232 286 248 290 260 303Z"/>
+    </g>
+    <circle cx="142" cy="150" r="92" fill="none" stroke="#fff" stroke-opacity=".46" stroke-width="2"/>
+  </g>
+  <rect x="1" y="1" width="1038" height="298" rx="31" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="2"/>
+  <g aria-label="МАИнчик" fill="#fff" transform="translate(232 -1) scale(.375)">
+    <path d="M161.5 223V127C161.5 112 171 103 186 103C202 103 210 110 216 126L236.5 181L257 126C263 110 271 103 287 103C302 103 311.5 112 311.5 127V223C311.5 237 305 244.5 292 244.5S273.5 237 273.5 223V165L252.5 220C249 229 244 232.5 236.5 232.5S224 229 220.5 220L199.5 165V223C199.5 237 193 244.5 180.5 244.5S161.5 237 161.5 223Z"/>
+    <path fill-rule="evenodd" d="M330 220L359 129C365 111 377 103 394.5 103S424 111 430 129L459 220C463 234 455 244.5 442 244.5C430 244.5 424 239 420.5 228L418 220H371L368.5 228C365 239 359 244.5 347 244.5C334 244.5 326 234 330 220ZM380.5 187H408L395 139H393.5Z"/>
+    <path d="M477 221V126C477 111 484 103 498 103S518.5 111 518.5 126V179.5L555 120C562 108 568 103 581 103C596 103 603 111 603 126V221C603 237 596 244.5 582 244.5S561 237 561 221V167.5L525 227C518 239 512 244.5 499 244.5C484 244.5 477 237 477 221Z"/>
+    <path d="M626.5 221V155C626.5 140 633.5 132.5 647.5 132.5S668 140 668 155V172H694.5V155C694.5 140 701.5 132.5 715 132.5S736 140 736 155V221C736 237 729 244.5 715 244.5S694.5 237 694.5 221V202H668V221C668 237 661 244.5 647.5 244.5S626.5 237 626.5 221Z"/>
+    <path d="M756 155C756 140 763 132.5 777 132.5S797.5 140 797.5 155V166C797.5 176 801 180 809 180C814 180 817 178 820.5 175V155C820.5 140 827 132.5 841 132.5S862 140 862 155V221C862 237 855 244.5 841 244.5S820.5 237 820.5 221V203.5C813 208 804 210.5 794 210.5C769 210.5 756 197 756 172Z"/>
+    <path d="M883 222V155C883 140 889 132.5 903 132.5S922.5 140 922.5 155V187L946 149C953 137 960 132.5 971.5 132.5C985.5 132.5 992.5 140 992.5 155V222C992.5 237 986 244.5 972.5 244.5S953 237 953 222V189L929 228C922 240 916 244.5 904 244.5C890 244.5 883 237 883 222Z"/>
+    <path d="M1014 222V155C1014 140 1021 132.5 1035 132.5S1055.5 140 1055.5 155V173L1084 141C1093 131 1103 130 1112 136C1122 142 1123 153 1114 163L1091.5 186L1116 214C1125 225 1122 236 1113 241.5C1103 247 1093 245 1085 236L1055.5 201V222C1055.5 237 1049 244.5 1035 244.5S1014 237 1014 222Z"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#fafaff">
+    <text x="992" y="76" text-anchor="end" font-size="30" font-weight="700" fill="#eee6ff">Открыть канал ↗</text>
+    <text x="292" y="146" font-size="37" fill="#dfe0ea">Telegram-бот для знакомств
+      <tspan x="292" dy="43">студентов МАИ</tspan></text>
+    <text x="292" y="253" font-size="35" textLength="695" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0baff" font-weight="700">1 400</tspan> пользователей за первую неделю</text>
+  </g>
+</svg>
