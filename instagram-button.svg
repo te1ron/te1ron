@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="54" viewBox="0 0 220 54">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#29192f"/>
+      <stop offset="100%" stop-color="#1c1524"/>
+    </linearGradient>
+
+    <linearGradient id="logo" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffba65"/>
+      <stop offset="50%" stop-color="#f34c85"/>
+      <stop offset="100%" stop-color="#a478ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="218" height="52" rx="12"
+        fill="url(#bg)" stroke="#87436f"/>
+
+  <rect x="18" y="14" width="26" height="26" rx="7"
+        fill="none" stroke="url(#logo)" stroke-width="2.6"/>
+
+  <circle cx="31" cy="27" r="6"
+          fill="none" stroke="url(#logo)" stroke-width="2.4"/>
+
+  <circle cx="38" cy="20" r="1.7" fill="#f986c2"/>
+
+  <text x="60" y="33" font-family="Arial, sans-serif"
+        font-size="19" font-weight="600" fill="#fce4f2">Instagram</text>
+
+  <path d="M185 20 H198 V33 M198 20 L185 33"
+        fill="none" stroke="#ed83ba" stroke-width="2"
+        stroke-linecap="round"/>
+</svg>
