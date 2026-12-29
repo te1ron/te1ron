@@ -12,6 +12,6 @@
 
 ## Другие проекты
 
-<a href="[https://github.com/te1ron/vkus-prazdnika](https://vkus-prazdnika.vercel.app/)">
+<a href="https://vkus-prazdnika.vercel.app/">
   <img src="vkus-prazdnika-card.svg" width="49%" alt="Вкус праздника">
 </a>
