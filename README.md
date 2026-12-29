@@ -9,3 +9,9 @@
 ## Главный проект
 
 [![МАИнчик · 1 400 пользователей за первую неделю](mainchik-card.svg)](https://t.me/mainchik)
+
+## Другие проекты
+
+<a href="https://github.com/te1ron/vkus-prazdnika">
+  <img src="vkus-prazdnika-card.svg" width="49%" alt="Вкус праздника">
+</a>
