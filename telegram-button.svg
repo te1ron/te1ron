@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="54" viewBox="0 0 220 54">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10283d"/>
+      <stop offset="100%" stop-color="#10151e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="218" height="52" rx="12"
+        fill="url(#bg)" stroke="#276a9e"/>
+
+  <g transform="translate(16 13) scale(1.2)">
+    <path d="M22.7 4.85 19.4 20.31c-.25 1.1-.9 1.37-1.82.85l-5.03-3.68-2.43 2.32c-.27.27-.49.49-1.01.49l.36-5.11 9.35-8.29c.41-.36-.09-.56-.63-.2L6.66 13.9l-4.97-1.55c-1.08-.33-1.1-1.07.22-1.59L21.3 3.29c.9-.33 1.69.2 1.4 1.56Z"
+          fill="#50c5ff"/>
+  </g>
+
+  <text x="60" y="33" font-family="Arial, sans-serif"
+        font-size="19" font-weight="600" fill="#e1f3ff">Telegram</text>
+
+  <path d="M185 20 H198 V33 M198 20 L185 33"
+        fill="none" stroke="#65c7ff" stroke-width="2"
+        stroke-linecap="round"/>
+</svg>
