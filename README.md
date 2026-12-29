@@ -4,7 +4,7 @@
 
 **AI-автоматизация · Дизайн · Программирование**
 
-[![Telegram](telegram-button.svg)](https://t.me/te1ron)
+[![Telegram](telegram-button.svg)](https://t.me/te1ron) [![Instagram](instagram-button.svg)](https://www.instagram.com/te1rongg/)
 
 ## Главный проект
 
