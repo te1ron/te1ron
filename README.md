@@ -4,7 +4,7 @@
 
 **AI-автоматизация · Дизайн · Программирование**
 
-Связаться со мной → [**Telegram ↗**](https://t.me/te1ron)
+[![Telegram](telegram-button.svg)](https://t.me/te1ron)
 
 ## Главный проект
 
