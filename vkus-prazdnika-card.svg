@@ -17,7 +17,8 @@
     <text x="130" y="94" fill="#b9c6d9" font-size="20">Новогоднее меню</text>
     <path d="M30 133 H480" stroke="#ffffff" opacity=".14"/>
     <text x="30" y="179" fill="#ffd580" font-size="32" font-weight="bold">24 рецепта</text>
-    <text x="30" y="216" fill="#b9c6d9" font-size="20">React · JavaScript · Vite</text>
+    <text x="30" y="210" fill="#b9c6d9" font-size="18">Пересчёт порций · Пошаговые рецепты</text>
+    <text x="30" y="233" fill="#b9c6d9" font-size="18">Персональные новогодние предсказания</text>
   </g>
   <path d="M459 27 H482 V50 M482 27 L455 54" stroke="#ffd580" stroke-width="2.5" fill="none" stroke-linecap="round"/>
 </svg>
